@@ -14,12 +14,12 @@
 
 ### 📊 Jonli Xizmatlar Holati (Live Status)
 
-> **Oxirgi tekshiruv vaqti:** `2026-12-27 15:45:23 (UTC+5)`
+> **Oxirgi tekshiruv vaqti:** `2026-12-28 00:26:29 (UTC+5)`
 
 | Servis | URL | Holati | HTTP Status | Javob tezligi |
 | :--- | :--- | :---: | :---: | :---: |
-| **Safaar Production API** | `https://api.safaar.uz/v1/health` | 🟢 Operational | `200` | `1026ms` |
-| **GitHub Public API** | `https://api.github.com` | 🟢 Operational | `200` | `53ms` |
+| **Safaar Production API** | `https://api.safaar.uz/v1/health` | 🟢 Operational | `200` | `771ms` |
+| **GitHub Public API** | `https://api.github.com` | 🟢 Operational | `200` | `25ms` |
 | **Cloudflare DNS** | `https://1.1.1.1` | 🟢 Operational | `200` | `73ms` |
 
 ---
